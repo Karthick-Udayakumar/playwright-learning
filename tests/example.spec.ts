@@ -7,6 +7,12 @@ test('has title', async ({ page }) => {
   await expect(page).toHaveTitle(/Playwright/);
 });
 
+test("Launch google", async({page}) =>{
+  await page.goto("https://www.google.com")
+  await expect(page).toHaveTitle("Google");
+  await page.pause();
+});
+
 test('get started link', async ({ page }) => {
   await page.goto('https://playwright.dev/');
 
