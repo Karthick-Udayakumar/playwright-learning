@@ -10,4 +10,6 @@ test('forward and backward action', async({page})=>{
     console.log(await page.title());
     await page.goBack();
     console.log(await page.title());
+
+    await page.reload();
 })
