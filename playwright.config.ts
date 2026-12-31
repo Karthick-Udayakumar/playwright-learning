@@ -18,7 +18,8 @@ export default defineConfig({
     screenshot: 'only-on-failure',
     headless: false,
     trace: 'retain-on-failure',
-    video: 'retain-on-failure'
+    video: 'retain-on-failure',
+    testIdAttribute: 'data-selenium'
   },
 
   /* Configure projects for major browsers */
